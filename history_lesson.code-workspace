@@ -1,0 +1,24 @@
+{
+	"folders": [
+		{
+			"name": "history_lesson",
+			"path": "../history_lesson"
+		},
+		{
+			"name": "less-hiss",
+			"path": "../less-hiss"
+		},
+		{
+			"path": "../new"
+		},
+		{
+			"path": "../finish-class"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "less-hiss"
+	}
+}
